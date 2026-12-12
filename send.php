@@ -27,10 +27,10 @@ try {
     $mail->Port       = 465;                                    //TCP port to connect to; use 587 if you have set `SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS`
 
     //Recipients
-    $mail->setFrom('888000@gmail.com', 'visitor');
+    $mail->setFrom('', 'visitor');
      
      
-    $mail->addAddress('123@gmail.com', 'Anurag');    //Add a recipient
+    $mail->addAddress('', 'Anurag');    //Add a recipient
     
     
    
